@@ -535,6 +535,54 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   .brand .logo-img{width:128px;height:38px}
 }
 
+@media(max-width:600px){
+
+  .call-pill .num,.call-pill{white-space:nowrap}
+
+  .hero{height:auto;min-height:0}
+  .hero-content{height:auto;padding:34px 0 40px}
+  .hero-logo{width:min(var(--hero-logo-w,620px),66vw)}
+  .hero-award,.hero-badge{margin-bottom:14px}
+  .hero-tag{font-size:1.06rem;margin-top:14px;letter-spacing:.03em}
+  .hero p.sub{font-size:.97rem;line-height:1.55;margin:10px auto 22px}
+  .hero-actions,.final-actions{flex-direction:column;align-items:center;gap:10px}
+  .hero-actions .btn,.final-actions .btn{width:100%;max-width:330px;justify-content:center;padding:13px 20px}
+
+  .trust-row{grid-template-columns:1fr 1fr;gap:14px 12px;padding:18px 22px}
+  .trust-item{gap:9px}
+  .trust-item:has(> b){column-gap:9px}
+  .trust-item svg{width:20px;height:20px}
+  .trust-item .t-main,.trust-item > b{font-size:.84rem;line-height:1.2}
+  .trust-item .t-sub,.trust-item > span{display:none}
+
+  .pad,.sec{padding:50px 0}
+  .h-sec,.title{font-size:1.7rem}
+  .lead,.lede{font-size:.98rem}
+  .ba-cases{gap:40px;margin-top:36px}
+  .case-body h3{font-size:1.35rem}
+  .final-cta .wrap{padding:60px 22px}
+  .final-cta h2{font-size:1.8rem}
+  .final-cta p{font-size:1rem;margin-bottom:24px}
+
+  .foot-grid{grid-template-columns:1fr 1fr;gap:28px 18px;padding-bottom:30px}
+  .foot-grid > .foot-brand,.foot-grid > div:last-child{grid-column:1/-1}
+  .foot-links{gap:8px}
+  .foot-links a,.foot-links li{font-size:.88rem}
+  footer h4{margin-bottom:12px}
+  footer{padding-top:44px}
+
+  .svc-photo{position:relative}
+  .svc-go::after{content:"";position:absolute;inset:0;z-index:3}
+  .rev-dots{gap:2px}
+  .rev-dots button{box-sizing:content-box;padding:8px;background-clip:content-box}
+  .rev-dots button.active{background-clip:content-box}
+  .foot-bottom a.credit{display:inline-block;padding:6px 0}
+  .case-badge,.ba-tag{font-size:.74rem}
+
+  .wa-float{right:14px;bottom:14px}
+  .wa-float svg{width:26px;height:26px;margin:12px}
+}
+
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease var(--rv-d,0s),transform .8s cubic-bezier(.22,1,.36,1) var(--rv-d,0s)}
 .rv.in{opacity:1;transform:none}
 .rv.rv-pre{transition:none!important}
